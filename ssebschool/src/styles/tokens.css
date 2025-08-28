@@ -1,104 +1,81 @@
-@import "tailwindcss";
-
 :root {
-  /* College Theme - Bright & Academic */
-  --brand: #1e40af; /* Classic academic blue */
-  --brand-light: #3b82f6; /* Bright blue */
-  --brand-dark: #1e3a8a; /* Deep academic blue */
-  --brand-gradient: linear-gradient(135deg, #1e40af 0%, #3b82f6 50%, #2563eb 100%);
-  
-  /* College Accent Colors */
-  --accent-primary: #dc2626; /* Academic red */
-  --accent-secondary: #059669; /* Forest green */
-  --accent-warm: #ea580c; /* Orange */
-  --accent-cool: #0284c7; /* Sky blue */
-  --accent-gold: #ca8a04; /* Academic gold */
-  
-  /* Bright Background System */
-  --base: #ffffff; /* Pure white */
-  --base-light: #f8fafc; /* Light gray */
-  --base-medium: #f1f5f9; /* Medium light gray */
-  --base-dark: #e2e8f0; /* Darker light gray */
-  
-  /* College Text Hierarchy */
-  --text: #1e293b; /* Dark slate for headings */
-  --text-primary: #334155; /* Medium dark for body */
-  --text-soft: #475569; /* Medium gray for secondary */
-  --text-dim: #64748b; /* Light gray for subtle */
-  --text-muted: #94a3b8; /* Very light gray for labels */
+  /* ===== Professional College Brand Colors ===== */
+  --brand: #D94436;             /* Primary red */
+  --brand-light: #F27D72;       /* Light coral */
+  --brand-dark: #b8352a;
 
-  /* Light Surface System */
-  --surface-0: rgba(15, 23, 42, 0.02);
-  --surface-1: rgba(15, 23, 42, 0.04);
-  --surface-2: rgba(15, 23, 42, 0.06);
-  --surface-3: rgba(15, 23, 42, 0.08);
-  --surface-glass: rgba(255, 255, 255, 0.9);
+  --accent: #344973;            /* Deep blue */
+  --accent-primary: #344973;
+  --accent-secondary: #5a6d94;
 
-  /* Light Border System */
-  --border-light: rgba(15, 23, 42, 0.08);
-  --border-medium: rgba(15, 23, 42, 0.12);
-  --border-strong: rgba(15, 23, 42, 0.16);
-  
-  /* Modern Layout & Effects */
-  --radius: 1rem;
-  --radius-sm: 0.75rem;
-  --radius-md: 1.25rem;
+  /* Professional Dark Theme Base */
+  --base: #0F1419;              /* Professional dark blue-gray */
+  --base-light: #1C2128;        /* Slightly lighter */
+  --base-medium: #161B22;       /* Medium tone */
+  --base-dark: #0A0E13;         /* Darker tone */
+
+  /* Refined Text System */
+  --text: #F6F8FA;              /* Clean white for headings */
+  --text-primary: #E6EDF3;      /* Primary body text */
+  --text-soft: #C9D1D9;         /* Secondary text */
+  --text-dim: #8B949E;          /* Tertiary text */
+  --text-muted: #6E7681;        /* Subtle/disabled text */
+
+  /* Professional Glass & Surfaces */
+  --surface-0: rgba(246,248,250,0.03);
+  --surface-1: rgba(246,248,250,0.06);
+  --surface-2: rgba(246,248,250,0.09);
+  --surface-3: rgba(246,248,250,0.12);
+  --surface-glass: rgba(246,248,250,0.08);
+
+  --glass-bg: rgba(246,248,250,0.08);
+  --glass-border: rgba(246,248,250,0.15);
+  --glass-backdrop: blur(16px) saturate(180%);
+
+  /* Professional Card System */
+  --card: 246 248 250 / 8%;
+  --card-strong: 246 248 250 / 12%;
+  --card-hover: 246 248 250 / 15%;
+
+  /* Professional Borders */
+  --border-light: rgba(246,248,250,0.12);
+  --border-medium: rgba(246,248,250,0.20);
+  --border-strong: rgba(246,248,250,0.30);
+
+  /* Professional Shadow System */
+  --shadow-soft: 0 4px 12px rgba(0,0,0,0.15), 0 2px 4px rgba(0,0,0,0.12);
+  --shadow-medium: 0 8px 24px rgba(0,0,0,0.20), 0 4px 8px rgba(0,0,0,0.16);
+  --shadow-elev: 0 16px 48px rgba(0,0,0,0.28), 0 8px 16px rgba(0,0,0,0.20);
+  --shadow-glow: 0 0 0 1px rgba(217,68,54,0.20), 0 8px 32px rgba(52,73,115,0.15);
+
+  /* Consistent Border Radius */
+  --radius: 0.875rem;
+  --radius-sm: 0.625rem;
+  --radius-md: 1.125rem;
   --radius-lg: 1.5rem;
   --radius-xl: 2rem;
   --radius-2xl: 2.5rem;
-  --radius-3xl: 3rem;
-  
-  /* College Shadows */
-  --shadow-soft: 0 2px 8px rgba(15, 23, 42, 0.08);
-  --shadow-medium: 0 4px 16px rgba(15, 23, 42, 0.12);
-  --shadow-elev: 0 8px 32px rgba(15, 23, 42, 0.16);
-  --shadow-glow: 0 0 20px rgba(30, 64, 175, 0.2);
-  --shadow-glow-amber: 0 0 20px rgba(202, 138, 4, 0.2);
-  --shadow-glow-emerald: 0 0 20px rgba(5, 150, 105, 0.2);
-  
+
   /* Smooth Transitions */
-  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-medium: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-  
-  /* Consistent Spacing */
-  --space-xs: 0.5rem;
-  --space-sm: 0.75rem;
-  --space-md: 1rem;
-  --space-lg: 1.5rem;
-  --space-xl: 2rem;
-  --space-2xl: 3rem;
-  --space-3xl: 4rem;
-  --space-4xl: 6rem;
-  --space-5xl: 8rem;
-  
-  /* Typography Scale */
-  --text-xs: 0.75rem;
-  --text-sm: 0.875rem;
-  --text-base: 1rem;
-  --text-lg: 1.125rem;
-  --text-xl: 1.25rem;
-  --text-2xl: 1.5rem;
-  --text-3xl: 1.875rem;
-  --text-4xl: 2.25rem;
-  --text-5xl: 3rem;
-  --text-6xl: 3.75rem;
-  
-  /* Component Specific - College Theme */
-  --header-bg: rgba(255, 255, 255, 0.95);
-  --header-border: rgba(15, 23, 42, 0.08);
+  --transition-fast: 0.15s cubic-bezier(.2,.8,.2,1);
+  --transition-medium: 0.25s cubic-bezier(.2,.8,.2,1);
+  --transition-slow: 0.4s cubic-bezier(.2,.8,.2,1);
+
+  /* Layout */
   --header-height: 80px;
-  
-  --card-bg: rgba(255, 255, 255, 0.8);
-  --card-border: var(--border-light);
-  --card-hover-bg: rgba(255, 255, 255, 0.95);
-  --card-hover-border: var(--border-medium);
-  
-  --glass-bg: rgba(255, 255, 255, 0.85);
-  --glass-border: rgba(15, 23, 42, 0.12);
-  --glass-backdrop: blur(16px);
-  
-  /* Z-Index Scale */
+
+  /* Professional Background System */
+  --campus-gradient:
+    radial-gradient(1400px 800px at 50% 0%, rgba(52,73,115,0.06), transparent 70%),
+    radial-gradient(800px 600px at 100% 100%, rgba(217,68,54,0.04), transparent 60%),
+    linear-gradient(180deg, var(--base-dark) 0%, var(--base) 30%, var(--base-medium) 70%, var(--base) 100%);
+
+  /* Professional Gradients */
+  --brand-gradient: linear-gradient(135deg, var(--brand) 0%, var(--brand-light) 100%);
+  --accent-gradient: linear-gradient(135deg, var(--accent) 0%, var(--accent-secondary) 100%);
+  --surface-gradient: linear-gradient(135deg, var(--surface-1) 0%, var(--surface-2) 100%);
+
+  /* Z-index scale */
   --z-dropdown: 1000;
   --z-sticky: 1020;
   --z-fixed: 1030;
@@ -109,72 +86,36 @@
   --z-toast: 1080;
 }
 
+/* ===== Optional Light Variant (toggle via .theme-light on <html>) ===== */
+.theme-light {
+  --base: #F2F2F2;
+  --base-light: #ffffff;
+  --base-medium: #e6e6e6;
+  --base-dark: #cccccc;
 
-#submenu{
-  padding: 30px !important;
+  --text: #0D0D0D;
+  --text-primary: #1a1a1a;
+  --text-soft: #444444;
+  --text-dim: #666666;
+  --text-muted: #888888;
+
+  --surface-0: rgba(13, 13, 13, 0.03);
+  --surface-1: rgba(13, 13, 13, 0.06);
+  --surface-2: rgba(13, 13, 13, 0.08);
+  --surface-3: rgba(13, 13, 13, 0.12);
+
+  --glass-bg: rgba(242, 242, 242, 0.92);
+  --glass-border: rgba(13,13,13,0.12);
+
+  --border-light: rgba(13,13,13,0.08);
+  --border-medium: rgba(13,13,13,0.12);
+  --border-strong: rgba(13,13,13,0.16);
+
+  --campus-gradient:
+    radial-gradient(1200px 600px at 50% -10%, rgba(52,73,115,0.08), transparent 60%),
+    linear-gradient(135deg, #F2F2F2 0%, #ffffff 50%, #e6e6e6 100%);
 }
 
-#submenu .grid {
-  padding: 20px 0 !important;
-}
-
-#submenu #child {
-  padding: 10px 0 !important;
-}
-
-
-/* Remove conflicting header padding - handled in component */
-
-/* Responsive Adjustments */
 @media (min-width: 768px) {
-  :root {
-    --header-height: 88px;
-    --radius: 1.125rem;
-    --radius-lg: 1.75rem;
-    --radius-xl: 2.25rem;
-  }
-}
-
-@media (min-width: 1024px) {
-  :root {
-    --radius: 1.25rem;
-    --radius-lg: 2rem;
-    --radius-xl: 2.5rem;
-  }
-}
-
-/* Theme Variants */
-.theme-warm {
-  --accent-primary: #f59e0b;
-  --brand: #dc2626;
-}
-
-.theme-cool {
-  --accent-primary: #06b6d4;
-  --brand: #0ea5e9;
-}
-
-.theme-nature {
-  --accent-primary: #10b981;
-  --brand: #059669;
-}
-
-/* High Contrast Support */
-@media (prefers-contrast: high) {
-  :root {
-    --border-light: rgba(248, 250, 252, 0.25);
-    --border-medium: rgba(248, 250, 252, 0.35);
-    --border-strong: rgba(248, 250, 252, 0.45);
-    --text-soft: #f1f5f9;
-    --text-dim: #e2e8f0;
-  }
-}
-
-/* Reduced Motion */
-@media (prefers-reduced-motion: reduce) {
-  :root {
-    --transition-fast: 0.01ms;
-    --transition-medium: 0.01ms;
-    --transition-slow: 0.01ms;
-  }
+  :root { --header-height: 88px; }
 }

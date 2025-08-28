@@ -6,29 +6,24 @@ export const NAV = [
   },
 
   { 
-    label: 'About', 
+    label: 'About Us', 
     href: '/about',
     description: 'Learn about our mission, vision and heritage',
     children: [
       { 
-        label: 'About SSB', 
-        href: '/about',
-        description: 'Our story, mission, and values'
+        label: 'Overview', 
+        href: '/about/overview',
+        description: 'Complete overview of SSB Puttaparthi'
       },
       { 
-        label: 'Inspired Beginnings', 
-        href: '/about/inspired-beginnings',
-        description: 'The founding story of SSB'
+        label: 'Mission & Vision', 
+        href: '/about/mission-vision',
+        description: 'Our mission, vision, and values'
       },
       { 
-        label: 'Chairman\'s Message', 
-        href: '/about/chairman-message',
-        description: 'Message from our Chairman'
-      },
-      { 
-        label: 'Dean\'s Message', 
-        href: '/about/deans-message',
-        description: 'Academic leadership perspective'
+        label: 'About Chairperson', 
+        href: '/about/chairperson',
+        description: 'Message from our Chairperson'
       },
       { 
         label: 'Governing Body', 
@@ -36,122 +31,120 @@ export const NAV = [
         description: 'Our governing council members'
       },
       { 
-        label: 'MOUs & Partnerships', 
-        href: '/about/mous',
-        description: 'Industry and academic partnerships'
+        label: 'SSB Policies & Documents', 
+        href: '/about/policies-documents',
+        description: 'Institutional policies and important documents'
       },
       { 
-        label: 'RIT Program', 
-        href: '/about/rit-program',
-        description: 'Research and Innovation initiatives'
+        label: 'Academic Council', 
+        href: '/about/academic-council',
+        description: 'Academic governance and oversight'
+      },
+      { 
+        label: 'Finance Committee', 
+        href: '/about/finance-committee',
+        description: 'Financial governance and management'
+      },
+      { 
+        label: 'Organisation Chart', 
+        href: '/about/organisation-chart',
+        description: 'Institutional organizational structure'
+      },
+      { 
+        label: 'About RISE', 
+        href: '/about/rise',
+        description: 'Research, Innovation, and Startup Ecosystem'
+      },
+      { 
+        label: 'MOUs', 
+        href: '/about/mous',
+        description: 'Memorandums of Understanding and partnerships'
+      },
+      { 
+        label: 'Milestones Achieved', 
+        href: '/about/milestones',
+        description: 'Key achievements and milestones'
       },
       {
-        label: 'Awards & Recognition',
-        href: '/about/awards',
-        description: 'Honors and achievements'
+        label: 'SSB Standard Operating Procedure',
+        href: '/about/sop',
+        description: 'Standard operating procedures and guidelines'
       }
     ]
   },
 
   { 
-    label: 'Programs', 
-    href: '/programs',
-    description: 'Explore our MBA and PGDM offerings',
+    label: 'Admissions', 
+    href: '/admissions',
+    description: 'Join our academic community',
     children: [
       { 
-        label: 'All Programs', 
-        href: '/programs',
-        description: 'Overview of MBA and PGDM programs'
+        label: 'Courses Offered', 
+        href: '/admissions/courses',
+        description: 'All academic courses and programs'
       },
       { 
-        label: 'MBA Program', 
-        href: '/programs/mba',
-        description: 'Master of Business Administration'
+        label: 'Admission Procedure', 
+        href: '/admissions/admission-procedure',
+        description: 'Step-by-step admission process'
       },
       { 
-        label: 'PGDM Program', 
-        href: '/programs/pgdm',
-        description: 'Post Graduate Diploma in Management'
+        label: 'Fee Structure', 
+        href: '/admissions/fee-structure',
+        description: 'Course fees and payment details'
       },
       { 
-        label: 'Specializations', 
-        href: '/programs/specializations',
-        description: 'Available specialization options'
-      },
-      { 
-        label: 'Curriculum & Syllabus', 
-        href: 'https://sanskrithibschool.com/assets/docs/Syllabus.pdf', 
-        external: true,
-        description: 'Download detailed syllabus'
-      },
-      { 
-        label: 'Academic Calendar', 
-        href: '/programs/academic-calendar',
-        description: 'Important academic dates'
-      },
-      { 
-        label: 'Admissions', 
-        href: '/admissions',
-        description: 'How to apply and join SSB'
+        label: 'Online Fee Payment', 
+        href: '/admissions/fee-payment',
+        description: 'Online fee payment portal'
       },
       { 
         label: 'Scholarships', 
-        href: '/scholarships',
-        description: 'Financial aid and merit scholarships'
+        href: '/admissions/scholarships',
+        description: 'Merit-based scholarships and financial aid'
+      },
+      { 
+        label: 'EAMCET Ranks/ECET Ranks', 
+        href: '/admissions/ranks',
+        description: 'Entrance exam rank requirements'
+      },
+      { 
+        label: 'Admissions Committee', 
+        href: '/admissions/admissions-committee',
+        description: 'Admissions committee members and policies'
+      },
+      { 
+        label: 'Academic Calendar', 
+        href: '/admissions/calendar',
+        description: 'Important academic dates and events'
+      },
+      { 
+        label: 'Academic Regulations', 
+        href: '/admissions/regulations',
+        description: 'Academic rules and regulations'
       }
     ]
   },
 
   { 
-    label: 'Faculty', 
-    href: '/faculty',
-    description: 'Meet our distinguished faculty members'
-  },
-
-  { 
-    label: 'Placements', 
-    href: '/placements',
-    description: 'Career services and placement records',
+    label: 'Academics', 
+    href: '/academics',
+    description: 'Our academic programs and excellence',
     children: [
       { 
-        label: 'Placement Overview', 
-        href: '/placements',
-        description: 'Our placement philosophy and approach'
+        label: 'About BBA', 
+        href: '/academics/bba',
+        description: 'Bachelor of Business Administration program'
       },
       { 
-        label: 'Placement Cell', 
-        href: '/placements/cell',
-        description: 'Career services and support'
+        label: 'About MBA', 
+        href: '/academics/mba',
+        description: 'Master of Business Administration program'
       },
       { 
-        label: 'Industry Connect', 
-        href: '/placements/industry-connect',
-        description: 'Corporate partnerships and interactions'
-      },
-      { 
-        label: 'Training & Activities', 
-        href: '/placements/activities',
-        description: 'Skill development and training programs'
-      },
-      { 
-        label: 'Placement Statistics', 
-        href: '/placements/statistics',
-        description: 'Year-wise placement data and trends'
-      },
-      { 
-        label: 'Our Recruiters', 
-        href: '/placements/recruiters',
-        description: 'Companies that hire our graduates'
-      },
-      {
-        label: 'Success Stories',
-        href: '/placements/success-stories',
-        description: 'Alumni achievements and testimonials'
-      },
-      {
-        label: 'Internship Program',
-        href: '/placements/internships',
-        description: 'Summer internship opportunities'
+        label: 'About PGDM', 
+        href: '/academics/pgdm',
+        description: 'Post Graduate Diploma in Management program'
       }
     ]
   },
@@ -159,179 +152,271 @@ export const NAV = [
   { 
     label: 'Campus Life', 
     href: '/campus-life',
-    description: 'Facilities, activities and student experience',
+    description: 'Vibrant student life and facilities',
     children: [
       { 
-        label: 'Campus Overview', 
-        href: '/facilities',
-        description: 'Our beautiful Puttaparthi campus'
+        label: 'About SSB Campus', 
+        href: '/campus-life/campus',
+        description: 'Our beautiful campus overview'
       },
       { 
-        label: 'Academic Facilities', 
-        href: '/facilities/academic',
-        description: 'Classrooms, library, and labs'
-      },
-      { 
-        label: 'Library & Resources', 
-        href: '/facilities/library',
+        label: 'Library', 
+        href: '/campus-life/library',
         description: 'Digital and physical learning resources'
       },
       { 
-        label: 'IT Infrastructure', 
-        href: '/facilities/it-infrastructure',
-        description: 'Technology and computing facilities'
+        label: 'Transportation', 
+        href: '/campus-life/transportation',
+        description: 'Campus and city transport services'
       },
       { 
-        label: 'Sports & Recreation', 
-        href: '/facilities/sports',
-        description: 'Sports facilities and activities'
+        label: 'Hostel Facility', 
+        href: '/campus-life/hostel',
+        description: 'On-campus accommodation facilities'
       },
       { 
-        label: 'Hostel & Accommodation', 
-        href: '/facilities/student-residential',
-        description: 'On-campus living facilities'
+        label: 'Cafeteria', 
+        href: '/campus-life/cafeteria',
+        description: 'Dining and food services'
       },
       { 
-        label: 'Transport Services', 
-        href: '/facilities/transport',
-        description: 'Campus and city transportation'
+        label: 'Computer Centre', 
+        href: '/campus-life/computer-centre',
+        description: 'IT infrastructure and computer labs'
       },
-      {
-        label: 'Student Clubs',
-        href: '/campus-life/clubs',
-        description: 'Student organizations and activities'
+      { 
+        label: 'Sports Facility', 
+        href: '/campus-life/sports',
+        description: 'Sports and recreational facilities'
       },
-      {
-        label: 'Events & Festivals',
-        href: '/campus-life/events',
-        description: 'Annual events and celebrations'
+      { 
+        label: 'Activities & Events', 
+        href: '/campus-life/activities',
+        description: 'Student activities and campus events'
       }
     ]
   },
 
-  // { 
-  //   label: 'Research & Innovation', 
-  //   href: '/research',
-  //   description: 'Research initiatives and innovation programs',
-  //   children: [
-  //     {
-  //       label: 'Research Centers',
-  //       href: '/research/centers',
-  //       description: 'Specialized research facilities'
-  //     },
-  //     {
-  //       label: 'Faculty Research',
-  //       href: '/research/faculty',
-  //       description: 'Ongoing research projects'
-  //     },
-  //     {
-  //       label: 'Student Research',
-  //       href: '/research/student',
-  //       description: 'Student research opportunities'
-  //     },
-  //     {
-  //       label: 'Publications',
-  //       href: '/research/publications',
-  //       description: 'Research papers and articles'
-  //     },
-  //     {
-  //       label: 'Innovation Lab',
-  //       href: '/research/innovation-lab',
-  //       description: 'Startup incubation and innovation'
-  //     },
-  //     {
-  //       label: 'Conferences & Seminars',
-  //       href: '/research/conferences',
-  //       description: 'Academic events and symposiums'
-  //     }
-  //   ]
-  // },
-
   { 
-    label: 'Governance', 
-    href: '/governance',
-    description: 'Institutional governance and compliance',
+    label: 'Examinations', 
+    href: '/examinations',
+    description: 'Examination policies and procedures',
     children: [
       { 
-        label: 'Committees & Cells', 
-        href: '/committees',
-        description: 'Various institutional committees'
+        label: 'Team Members', 
+        href: '/examinations/team',
+        description: 'Examination committee and staff members'
       },
       { 
-        label: 'Mandatory Disclosure', 
-        href: '/mandatory-disclosure',
-        description: 'Statutory information and reports'
+        label: 'Evaluation Procedure', 
+        href: '/examinations/evaluation-procedure',
+        description: 'Assessment and evaluation methodology'
       },
       { 
-        label: 'UGC Self-disclosure', 
-        href: '/ugc-self-disclosure',
-        description: 'UGC compliance documentation'
+        label: 'Academic Calendar', 
+        href: '/examinations/calendar',
+        description: 'Examination schedule and important dates'
       },
       { 
-        label: 'NAAC Accreditation', 
-        href: '/naac',
-        description: 'Quality assessment and accreditation'
+        label: 'Recounting & Re-Evaluation Procedure', 
+        href: '/examinations/recounting',
+        description: 'Process for result verification and re-evaluation'
       },
       { 
-        label: 'Grievance Redressal', 
-        href: '/grievance-redressal',
-        description: 'Student grievance portal'
+        label: 'Malpractices', 
+        href: '/examinations/malpractices',
+        description: 'Examination misconduct policies and penalties'
       },
-      {
-        label: 'Anti-Ragging Policy',
-        href: '/governance/anti-ragging',
-        description: 'Anti-ragging measures and reporting'
+      { 
+        label: 'Exams/Results Committee', 
+        href: '/examinations/committee',
+        description: 'Committee overseeing examinations and results'
       },
-      {
-        label: 'RTI Information',
-        href: '/governance/rti',
-        description: 'Right to Information details'
+      { 
+        label: 'Annual Examination Report', 
+        href: '/examinations/annual-report',
+        description: 'Yearly examination statistics and analysis'
+      },
+      { 
+        label: 'Previous Year Question Papers', 
+        href: '/examinations/question-papers',
+        description: 'Previous examination papers for reference'
+      },
+      { 
+        label: 'Downloads', 
+        href: '/examinations/downloads',
+        description: 'Application forms and certificate downloads'
       }
     ]
   },
 
-  // { 
-  //   label: 'Alumni', 
-  //   href: '/alumni',
-  //   description: 'Connect with our alumni network',
-  //   children: [
-  //     {
-  //       label: 'Alumni Network',
-  //       href: '/alumni',
-  //       description: 'Join our global alumni community'
-  //     },
-  //     {
-  //       label: 'Alumni Directory',
-  //       href: '/alumni/directory',
-  //       description: 'Connect with fellow graduates'
-  //     },
-  //     {
-  //       label: 'Alumni Events',
-  //       href: '/alumni/events',
-  //       description: 'Reunions and networking events'
-  //     },
-  //     {
-  //       label: 'Alumni Stories',
-  //       href: '/alumni/stories',
-  //       description: 'Success stories and achievements'
-  //     },
-  //     {
-  //       label: 'Give Back',
-  //       href: '/alumni/give-back',
-  //       description: 'Support current students and institution'
-  //     },
-  //     {
-  //       label: 'Career Services',
-  //       href: '/alumni/career-services',
-  //       description: 'Continued career support'
-  //     }
-  //   ]
-  // },
+  { 
+    label: 'Placements', 
+    href: '/placements',
+    description: 'Career opportunities and industry connections',
+    children: [
+      { 
+        label: 'Team Members', 
+        href: '/placements/team',
+        description: 'Placement cell team and coordinators'
+      },
+      { 
+        label: 'Vision & Mission of Placement Cell', 
+        href: '/placements/vision-mission',
+        description: 'Our placement philosophy and objectives'
+      },
+      { 
+        label: 'Training Programs', 
+        href: '/placements/training',
+        description: 'Skill development and career preparation'
+      },
+      { 
+        label: 'Campus Drives', 
+        href: '/placements/campus-drives',
+        description: 'On-campus recruitment activities'
+      },
+      { 
+        label: 'MOUs & Collaborations', 
+        href: '/placements/mous',
+        description: 'Industry partnerships and collaborations'
+      },
+      { 
+        label: 'Placement Statistics', 
+        href: '/placements/statistics',
+        description: 'Year-wise placement data and analytics'
+      },
+      { 
+        label: 'e Learning', 
+        href: '/placements/elearning',
+        description: 'Online learning resources and platforms'
+      },
+      { 
+        label: 'Internships', 
+        href: '/placements/internships',
+        description: 'Summer internship programs and opportunities'
+      }
+    ]
+  },
 
   { 
-    label: 'Contact Us', 
-    href: '/contact',
-    description: 'Get in touch with us'
+    label: 'Committees', 
+    href: '/committees',
+    description: 'Institutional committees and governance',
+    children: [
+      { 
+        label: 'IQAC', 
+        href: '/committees/iqac',
+        description: 'Internal Quality Assurance Cell'
+      },
+      { 
+        label: 'Anti Ragging', 
+        href: '/committees/anti-ragging',
+        description: 'Anti-ragging measures and reporting'
+      },
+      { 
+        label: 'Students Grievance Redressal Committee', 
+        href: '/committees/grievance-redressal',
+        description: 'Student grievance redressal and support'
+      },
+      { 
+        label: 'NPTEL Local Chapter', 
+        href: '/committees/nptel',
+        description: 'National Programme on Technology Enhanced Learning'
+      },
+      { 
+        label: 'SC & ST Cell', 
+        href: '/committees/sc-st-cell',
+        description: 'Scheduled Caste and Scheduled Tribe Cell'
+      },
+      { 
+        label: 'College Academic Committee', 
+        href: '/committees/academic',
+        description: 'Academic governance and oversight'
+      },
+      { 
+        label: 'IIC Committee', 
+        href: '/committees/iic',
+        description: 'Institution Innovation Council'
+      },
+      { 
+        label: 'R & D Cell', 
+        href: '/committees/rnd-cell',
+        description: 'Research and Development Cell'
+      },
+      { 
+        label: 'Women Empowerment Cell', 
+        href: '/committees/women-empowerment',
+        description: 'Women empowerment and support'
+      },
+      { 
+        label: 'Internal Complaint Committee', 
+        href: '/committees/internal-complaint',
+        description: 'Internal complaints and grievances'
+      },
+      { 
+        label: 'Library Committee', 
+        href: '/committees/library',
+        description: 'Library management and policies'
+      },
+      { 
+        label: 'Student Welfare Committee', 
+        href: '/committees/student-welfare',
+        description: 'Student welfare and support services'
+      },
+      { 
+        label: 'Extra Curricular Activities Committee', 
+        href: '/committees/extra-curricular',
+        description: 'Extra-curricular activities and events'
+      },
+      { 
+        label: 'Career Guidance & Higher Education Cell', 
+        href: '/committees/career-guidance',
+        description: 'Career guidance and higher education support'
+      },
+      { 
+        label: 'Games & Sports Cell', 
+        href: '/committees/games-sports',
+        description: 'Sports and recreational activities'
+      }
+    ]
+  },
+
+  { 
+    label: 'Community Service', 
+    href: '/community-service',
+    description: 'Social responsibility and community outreach',
+    children: [
+      { 
+        label: 'National Cadet Corps (NCC)', 
+        href: '/community-service/ncc',
+        description: 'Building disciplined citizens through military training and character development'
+      },
+      { 
+        label: 'National Service Scheme (NSS)', 
+        href: '/community-service/nss',
+        description: 'Fostering social consciousness and community service among students'
+      },
+      { 
+        label: 'Green Club', 
+        href: '/community-service/green-club',
+        description: 'Promoting environmental awareness and sustainable practices'
+      },
+      { 
+        label: 'Unnat Bharat Abhiyaan', 
+        href: '/community-service/unnat-bharat-abhiyaan',
+        description: 'Connecting higher education with rural communities for development'
+      },
+      { 
+        label: 'Ek Bharat Shreshtha Bharat', 
+        href: '/community-service/ek-bharat-srestha-bharat',
+        description: 'Fostering unity in diversity through cultural exchange'
+      },
+      { 
+        label: 'Viksit Bharat @2047', 
+        href: '/community-service/viksit-bharat-2047',
+        description: 'Contributing to India\'s vision of becoming a developed nation by 2047'
+      }
+    ]
   }
 ];
 

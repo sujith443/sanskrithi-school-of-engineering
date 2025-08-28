@@ -1,19 +1,38 @@
-import React, { Suspense } from 'react';
-import { Routes, Route } from 'react-router-dom';
-import Header from './components/Layout/Header.jsx';
+import React, { Suspense, useEffect } from 'react';
+import { Routes, Route, useLocation } from 'react-router-dom';
 import Footer from './components/Layout/Footer.jsx';
+import Sidebar from './components/Layout/Sidebar.jsx';
+import MobileNavigation from './components/Layout/MobileNavigation.jsx';
 import routes from './routes.jsx';
+
+// Scroll to top component
+function ScrollToTop() {
+  const location = useLocation();
+
+  useEffect(() => {
+    // Use setTimeout to ensure the page has rendered
+    const timer = setTimeout(() => {
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
+    }, 0);
+
+    return () => clearTimeout(timer);
+  }, [location.pathname]);
+
+  return null;
+}
 
 export default function App() {
   return (
     <div className="min-h-screen flex flex-col">
-      <Header />
-      <main className="flex-1 main-content">
+      <ScrollToTop />
+      <main className="flex-1">
         <Suspense fallback={
-          <div className="container py-16 flex items-center justify-center min-h-[50vh]">
+          <div className="flex items-center justify-center min-h-[50vh] p-16">
             <div className="text-center">
-              <div className="w-16 h-16 border-4 border-brand border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
-              <p className="text-text-soft">Loading...</p>
+              <div className="w-16 h-16 border-4 border-[var(--brand)] border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
+              <p className="text-[var(--text-soft)]">Loading...</p>
             </div>
           </div>
         }>
@@ -24,6 +43,7 @@ export default function App() {
           </Routes>
         </Suspense>
       </main>
+      <MobileNavigation />
       <Footer />
     </div>
   );
